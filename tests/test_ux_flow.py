@@ -273,7 +273,7 @@ def test_clearing_prep_data_does_not_rebuild_it_right_away(
     assert app.operator.prep_label.text() == ""
 
 
-def test_selected_thumbnail_keeps_its_colors() -> None:
+def test_selected_thumbnail_keeps_its_colors(qtbot) -> None:
     pixmap = QPixmap(16, 16)
     pixmap.fill(Qt.GlobalColor.darkYellow)
     icon: QIcon = _list_icon(pixmap)
