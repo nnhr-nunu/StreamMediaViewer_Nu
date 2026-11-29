@@ -309,6 +309,8 @@ class OperatorWindow(QMainWindow):
         bar_host = QWidget()
         bar = QHBoxLayout(bar_host)
         bar.setContentsMargins(0, 0, 0, 0)
+        # 間隔はスタイル任せにしない（OS ごとに変わると _bar_need の見積もりとずれて 1px 単位で詰まる）
+        bar.setSpacing(6)
         self._bar = bar
         self.btn_prev = _bar_button()
         self.btn_next = _bar_button()
